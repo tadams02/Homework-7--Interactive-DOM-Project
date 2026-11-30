@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f2eb">
+    <title>Little Wins | Interactive Planner</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="planner">
+      <header class="page-header">
+        <p class="eyebrow">A little space to focus</p>
+        <h1>Make room for <span>good things.</span></h1>
+        <p class="intro">Pick one small thing to do next. Progress is progress.</p>
+      </header>
+
+      <section class="encouragement panel" aria-labelledby="encouragement-title">
+        <div>
+          <p class="eyebrow">A note for today</p>
+          <h2 id="encouragement-title">Small steps still move you forward.</h2>
+        </div>
+        <button class="button button-secondary" id="encouragement-button" type="button">
+          A little encouragement
+        </button>
+      </section>
+
+      <section class="list-section panel" aria-labelledby="list-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Your list</p>
+            <h2 id="list-title">One thing at a time</h2>
+          </div>
+          <p class="list-count" id="list-count" aria-live="polite">0 items</p>
+        </div>
+
+        <form id="task-form">
+          <label for="task-input">What would feel good to finish?</label>
+          <div class="input-row">
+            <input
+              id="task-input"
+              name="task"
+              type="text"
+              placeholder="e.g. Take a quick walk"
+              autocomplete="off"
+              required
+              maxlength="100"
+            >
+            <button class="button button-primary" type="submit">Add to my list</button>
+          </div>
+          <p class="input-hint" id="input-hint">Your idea will show up below.</p>
+        </form>
+
+        <div class="preview" id="task-preview" aria-live="polite">
+          <span class="preview-dot" aria-hidden="true"></span>
+          <span id="preview-text">Your next little win will appear here as you type.</span>
+        </div>
+
+        <ul class="task-list" id="task-list" aria-label="Your planned tasks"></ul>
+        <p class="empty-state" id="empty-state">Your list is open and ready for a first step.</p>
+      </section>
+
+      <footer>There’s no rush. Just begin where you are.</footer>
+    </main>
+  </body>
+</html>
